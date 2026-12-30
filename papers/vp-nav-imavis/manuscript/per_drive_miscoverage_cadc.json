@@ -1,0 +1,107 @@
+{
+  "note": "Per-drive mean frame miscoverage under a single pooled q_hat.",
+  "checkpoint": "../../../checkpoints/cadc_split/checkpoint_final.pth",
+  "q_hat": 2.711702823638916,
+  "alpha": 0.2,
+  "max_frames_per_drive": 60,
+  "drives": {
+    "bare/2018_03_06_0001": {
+      "role": "calibration",
+      "n_frames": 60,
+      "mean_miscoverage": 0.11252154729416747,
+      "above_alpha": false
+    },
+    "bare/2018_03_06_0005": {
+      "role": "calibration",
+      "n_frames": 60,
+      "mean_miscoverage": 0.5221626984126984,
+      "above_alpha": true
+    },
+    "bare/2018_03_06_0008": {
+      "role": "calibration",
+      "n_frames": 60,
+      "mean_miscoverage": 0.15946450288841596,
+      "above_alpha": false
+    },
+    "bare/2018_03_06_0010": {
+      "role": "nominal",
+      "n_frames": 60,
+      "mean_miscoverage": 0.19334235593355262,
+      "above_alpha": false
+    },
+    "bare/2018_03_06_0013": {
+      "role": "nominal",
+      "n_frames": 50,
+      "mean_miscoverage": 0.17560426992332598,
+      "above_alpha": false
+    },
+    "bare/2018_03_06_0016": {
+      "role": "nominal",
+      "n_frames": 60,
+      "mean_miscoverage": 0.11353114478114477,
+      "above_alpha": false
+    },
+    "bare/2018_03_07_0001": {
+      "role": "calibration",
+      "n_frames": 50,
+      "mean_miscoverage": 0.11818574755706328,
+      "above_alpha": false
+    },
+    "bare/2018_03_07_0004": {
+      "role": "calibration",
+      "n_frames": 60,
+      "mean_miscoverage": 0.3519535133658386,
+      "above_alpha": true
+    },
+    "bare/2018_03_07_0006": {
+      "role": "nominal",
+      "n_frames": 60,
+      "mean_miscoverage": 0.38604076479076477,
+      "above_alpha": true
+    },
+    "covered/2019_02_27_0002": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.1072712146241558,
+      "above_alpha": false
+    },
+    "covered/2019_02_27_0011": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.4791127086197083,
+      "above_alpha": true
+    },
+    "covered/2019_02_27_0022": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.39058750490073685,
+      "above_alpha": true
+    },
+    "covered/2019_02_27_0034": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.21113231591064194,
+      "above_alpha": true
+    },
+    "covered/2019_02_27_0046": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.11805555555555555,
+      "above_alpha": false
+    },
+    "covered/2019_02_27_0058": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.46826166072489606,
+      "above_alpha": true
+    },
+    "covered/2019_02_27_0072": {
+      "role": "degraded",
+      "n_frames": 60,
+      "mean_miscoverage": 0.31839886964886965,
+      "above_alpha": true
+    }
+  },
+  "n_nominal_drives_above_alpha": 1,
+  "verdict": "HETEROGENEOUS: some nominal drives sit far above alpha under a single pooled quantile, so marginal validity holds on average while failing per session."
+}

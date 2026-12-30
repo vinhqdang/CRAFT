@@ -1,0 +1,29 @@
+Cover Letter
+Submission to: Image and Vision Computing, Special Issue "Visual Perception enabling
+Autonomous Navigation (VP-NAV)"
+Article type: VSI: VP-NAV
+
+Dear Guest Editors,
+
+We submit our manuscript, "From Robust Fusion to Statistically Valid Monitoring: An
+Anytime-Valid Conformal Layer for Detecting Real-World Weather-Onset Degradation in
+Multimodal 3D Perception," for consideration in the VP-NAV special issue.
+
+This work presents a statistically principled monitoring layer for multimodal 3D
+autonomous-vehicle perception: anytime-valid sequential testing via testing-by-betting
+e-processes, extended to spatially-resolved per-BEV-cell monitoring with online
+false-discovery-rate control, evaluated against real adverse-weather driving data from
+two independent datasets (Snowy Scenes and the Canadian Adverse Driving Conditions
+dataset). We also report, in full and without a positive spin, a negative finding
+concerning one candidate monitoring covariate.
+
+We believe this work aligns closely with the special issue's stated scope: multi-modal
+sensor fusion for autonomous navigation, learning-based perception systems, and robust
+visual perception under adverse weather conditions, validated with real benchmark
+datasets rather than only synthetic corruption.
+
+[Author names and affiliations withheld in this draft pending confirmation of the
+special issue's anonymity policy -- see plan.md's Disclosure & Differentiation note.]
+
+Sincerely,
+The Authors
